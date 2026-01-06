@@ -1,0 +1,230 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff;
+}
+
+/* ================= FULL WIDTH BREAKOUT ================= */
+.hero, footer {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-overlay h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+/* ================= VACATIONS SECTION ================= */
+.home-section {
+  padding: 80px 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+
+/* ================= MULTI ITEM CAROUSEL ================= */
+#vacationCarousel {
+  width: 100%;
+}
+
+.carousel-row {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+/* 3 cards desktop */
+.carousel-col {
+  flex: 0 0 33.333%;
+  max-width: 33.333%;
+}
+
+/* ================= CARD ================= */
+.carousel-card {
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carousel-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+/* ================= 🔥 PERFECT SQUARE IMAGE FIX 🔥 ================= */
+.image-wrapper {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* FORCE SQUARE */
+  overflow: hidden;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* Crop image correctly */
+  display: block;
+}
+
+/* ================= CARD BODY ================= */
+.carousel-body {
+  padding: 26px 20px 30px;
+  text-align: center;
+}
+
+.carousel-body h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.carousel-body p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* ================= CONTROLS ================= */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1) grayscale(100%) brightness(0);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+/* ================= CAROUSEL WRAPPER ================= */
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* ================= TRACK ================= */
+.carousel-track {
+  display: flex;
+  gap: 24px;
+  overflow-x: hidden;     /* hide overflow */
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+/* ================= SLIDE WIDTH ================= */
+.carousel-col {
+  flex: 0 0 calc(33.333% - 16px);
+}
+
+/* ================= BUTTONS ================= */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.carousel-btn.left { left: -20px; }
+.carousel-btn.right { right: -20px; }
+
+.carousel-btn:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .carousel-col {
+    flex: 0 0 calc(50% - 12px);
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-col {
+    flex: 0 0 100%;
+  }
+
+  .carousel-btn {
+    display: none; /* swipe only on mobile */
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .carousel-col {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .carousel-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background-color: #111;
+  color: white;
+  padding: 60px 0;
+  margin-top: 40px;
+}

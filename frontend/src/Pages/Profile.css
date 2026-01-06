@@ -1,0 +1,158 @@
+/* =========================
+   PAGE LAYOUT
+========================= */
+.profile-container {
+  min-height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 16px;
+}
+
+/* =========================
+   CARD
+========================= */
+.profile-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.profile-card h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* =========================
+   AVATAR
+========================= */
+/* =========================
+   AVATAR FIX (PERMANENT)
+========================= */
+
+.avatar-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+/* HARD CIRCLE CONTAINER */
+.avatar-wrapper {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;             /* 🔥 THIS IS CRITICAL */
+  background-color: #eaeaea;
+  border: 3px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* IMAGE MUST FILL CONTAINER */
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;            /* 🔥 FORCE CROP */
+  border-radius: 50%;           /* 🔥 DOUBLE SAFETY */
+  display: block;
+}
+
+/* UPLOAD BUTTON */
+.upload-btn {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #0077ff;
+  cursor: pointer;
+}
+
+
+.upload-btn:hover {
+  opacity: 0.8;
+}
+
+/* =========================
+   FORM
+========================= */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.input-group input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #0077ff;
+  box-shadow: 0 0 0 2px rgba(0, 119, 255, 0.15);
+}
+
+/* =========================
+   SAVE BUTTON
+========================= */
+.save-btn {
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #0077ff;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.save-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0, 119, 255, 0.3);
+}
+
+/* =========================
+   LOADING
+========================= */
+.loading {
+  text-align: center;
+  font-size: 16px;
+  padding: 60px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 22px;
+  }
+
+  .avatar-wrapper {
+    width: 100px;
+    height: 100px;
+  }
+}

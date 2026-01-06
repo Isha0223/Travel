@@ -1,0 +1,41 @@
+.my-bookings {
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.cancel-btn {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cancel-btn:disabled {
+  background: #aaa;
+}
+
+.status.booked {
+  color: green;
+}
+
+.status.cancelled {
+  color: orange;
+}
+
+.status.refunded {
+  color: blue;
+}
+
+.refund {
+  font-weight: bold;
+  color: #1976d2;
+}

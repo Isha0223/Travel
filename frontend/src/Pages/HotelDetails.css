@@ -1,0 +1,188 @@
+/* ================= PAGE ================= */
+.hotel-details {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ================= HERO IMAGE ================= */
+.hero-image {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* ================= THUMBNAILS ================= */
+.thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.thumbs img {
+  width: 90px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.7;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.thumbs img:hover {
+  opacity: 1;
+}
+
+.thumbs img.active {
+  opacity: 1;
+  border-color: #2563eb;
+}
+
+/* ================= INFO ================= */
+.hotel-details h2 {
+  margin-top: 20px;
+  font-size: 28px;
+}
+
+.hotel-details p {
+  margin: 6px 0;
+  color: #444;
+}
+
+/* ================= ROOM SELECTION ================= */
+.rooms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.room-card {
+  padding: 16px;
+  border-radius: 14px;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #ffffff;
+}
+
+.room-card:hover {
+  border-color: #2563eb;
+  transform: translateY(-3px);
+}
+
+.room-card.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.room-card h4 {
+  margin-bottom: 6px;
+}
+
+/* ================= DATE PICKER ================= */
+.dates {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.dates input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+/* ================= GUEST INPUT ================= */
+input[type="number"] {
+  width: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-top: 6px;
+}
+
+/* ================= ERROR ================= */
+.error {
+  color: #dc2626;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* ================= PRICE BOX ================= */
+.price-box {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 16px;
+  background: #f0fdf4;
+  border: 2px solid #22c55e;
+  width: fit-content;
+}
+
+.price-box h3 {
+  margin-bottom: 8px;
+  color: #166534;
+}
+
+.price-box p {
+  margin: 4px 0;
+}
+
+/* ================= BOOK BUTTON ================= */
+.book-btn {
+  margin-top: 24px;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 999px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.book-btn:hover {
+  background: #1e40af;
+}
+
+.book-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* ================= POPUP ================= */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup {
+  background: #ffffff;
+  padding: 30px 36px;
+  border-radius: 18px;
+  text-align: center;
+  max-width: 380px;
+}
+
+.popup h2 {
+  margin-bottom: 10px;
+}
+
+.popup button {
+  margin-top: 14px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}

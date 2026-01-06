@@ -1,0 +1,46 @@
+.myplaces-page {
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.add-place {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.add-place input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.add-place button {
+  padding: 8px 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.place-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.place-card button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.empty {
+  color: #6b7280;
+  text-align: center;
+}
